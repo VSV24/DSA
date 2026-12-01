@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/VSV24/DSA/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/VSV24/DSA/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/VSV24/DSA/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0075-sort-colors](https://github.com/VSV24/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0118-pascals-triangle](https://github.com/VSV24/DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/VSV24/DSA/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/VSV24/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/VSV24/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/VSV24/DSA/tree/main/0018-4sum/) | Medium |
 | [0049-group-anagrams](https://github.com/VSV24/DSA/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/VSV24/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/VSV24/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/VSV24/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/VSV24/DSA/tree/master/0242-valid-anagram) |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/VSV24/DSA/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/VSV24/DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/VSV24/DSA/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/VSV24/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0189-rotate-array](https://github.com/VSV24/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/VSV24/DSA/tree/main/0283-move-zeroes/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/VSV24/DSA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -194,4 +197,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/VSV24/DSA/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/VSV24/DSA/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/VSV24/DSA/tree/main/0073-set-matrix-zeroes/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/VSV24/DSA/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/VSV24/DSA/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
