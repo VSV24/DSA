@@ -19,15 +19,14 @@ class Solution:
             nums.reverse()
             return
 
-        successor = pivot + 1
+        # Find the rightmost element greater than the pivot.
+        successor = n - 1
 
-        # Find the smallest value greater than the pivot.
-        for index in range(pivot + 1, n):
-            if nums[index] > nums[pivot] and nums[index] <= nums[successor]:
-                successor = index
+        while nums[successor] <= nums[pivot]:
+            successor -= 1
 
         # Swap pivot and successor.
         nums[pivot], nums[successor] = nums[successor], nums[pivot]
 
-        # Reverse the suffix to get the smallest permutation.
+        # Reverse the suffix.
         nums[pivot + 1:] = reversed(nums[pivot + 1:])
