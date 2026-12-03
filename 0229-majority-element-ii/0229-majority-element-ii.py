@@ -1,22 +1,49 @@
 class Solution:
     def majorityElement(self, nums: list[int]) -> list[int]:
-        threshold = len(nums) // 3
-        frequency: dict[int, int] = {}
-        answer: list[int] = []
+        candidate1 = nums[0]
+        candidate2 = nums[0]
 
-        # Count the frequency of each element.
+        count1 = 0
+        count2 = 0
+
+        # Find two potential majority candidates.
         for value in nums:
-            frequency[value] = frequency.get(value, 0) + 1
+            if value == candidate1:
+                count1 += 1
 
-        # Sort elements in ascending order.
-        ordered_frequency = dict(sorted(frequency.items()))
+            elif value == candidate2:
+                count2 += 1
 
-        # Find elements appearing more than n/3 times.
-        for value, count in ordered_frequency.items():
-            if count > threshold:
-                answer.append(value)
+            elif count1 == 0:
+                candidate1 = value
+                count1 = 1
 
-            if len(answer) == 2:
-                break
+            elif count2 == 0:
+                candidate2 = value
+                count2 = 1
+
+            else:
+                count1 -= 1
+                count2 -= 1
+
+        verified1 = 0
+        verified2 = 0
+
+        # Verify the actual frequencies.
+        for value in nums:
+            if value == candidate1:
+                verified1 += 1
+
+            elif value == candidate2:
+                verified2 += 1
+
+        threshold = len(nums) // 3
+        answer = []
+
+        if verified1 > threshold:
+            answer.append(candidate1)
+
+        if candidate2 != candidate1 and verified2 > threshold:
+            answer.append(candidate2)
 
         return answer
